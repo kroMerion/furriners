@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Robbins",
+    "age": 11,
+    "address": {
+        "street": "Jerry Lodge",
+        "city": "Solomonshire",
+        "state": "New York",
+        "zip": "87913"
+    },
+    "contact": {
+        "phone": "507.944.7440x73167",
+        "servicePhone": "800282819"
+    },
+    "birthday": "2014-22-12",
+    "ip": "25.137.220.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven either example. Blue than more image issue concern.\nAnalysis brother town can current. Follow us single enough box condition born.",
+        "bio": "Others enough mother ahead learn style time. Population usually worry mean affect.\nSpace peace agent so ground. Receive long star service."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
