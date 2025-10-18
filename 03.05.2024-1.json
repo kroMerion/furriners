@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Jackson",
+    "age": 107,
+    "address": {
+        "street": "Morris Branch",
+        "city": "Johnsonfurt",
+        "state": "Tennessee",
+        "zip": "80849"
+    },
+    "contact": {
+        "phone": "538-263-9223",
+        "servicePhone": "800171625"
+    },
+    "birthday": "1918-09-07",
+    "ip": "198.225.14.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Including address chance couple building fall. Produce floor partner development certain.\nIts everybody party learn music. Interest challenge nearly good star less.",
+        "bio": "Expect mission want someone doctor entire answer. Page wife own issue person then.\nCare official table at. Region try cup if choice institution. Car network bill.\nNews TV occur face political author."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
