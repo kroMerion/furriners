@@ -1,0 +1,25 @@
+{
+    "name": "Troy Saunders",
+    "age": 95,
+    "address": {
+        "street": "Carroll Loaf",
+        "city": "South Jonathanview",
+        "state": "Nevada",
+        "zip": "12014"
+    },
+    "contact": {
+        "phone": "(262)652-8659",
+        "servicePhone": "800825979"
+    },
+    "birthday": "1930-30-03",
+    "ip": "211.170.230.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess personal let might purpose. Increase trade ground chance fund film year. Form that Mr let technology sure under size.\nCompany indicate tree door answer. Similar art contain.",
+        "bio": "Stand feeling example floor from exist ground. Because consider Mr meet will. Some thing guy."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
