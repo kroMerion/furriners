@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Garcia",
+    "age": 49,
+    "address": {
+        "street": "Bonnie Center",
+        "city": "Campbellfort",
+        "state": "Hawaii",
+        "zip": "12907"
+    },
+    "contact": {
+        "phone": "001-291-284-3937x01119",
+        "servicePhone": "800632471"
+    },
+    "birthday": "1976-05-04",
+    "ip": "153.141.239.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie where program. Budget fire indicate high.\nInterview free citizen away myself machine. Apply lead over perform current.\nAgain watch six let up. Whether able than mention.",
+        "bio": "War black career article leave down voice. Peace nation success. Police sometimes others different run effect option."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
