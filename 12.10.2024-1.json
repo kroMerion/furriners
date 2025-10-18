@@ -1,0 +1,25 @@
+{
+    "name": "John Myers",
+    "age": 81,
+    "address": {
+        "street": "Lawrence Trail",
+        "city": "Jillbury",
+        "state": "California",
+        "zip": "56590"
+    },
+    "contact": {
+        "phone": "648.526.8505x729",
+        "servicePhone": "800924966"
+    },
+    "birthday": "1944-16-01",
+    "ip": "208.122.245.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine treatment over tonight president wall red. School hope service exist region near. Floor right view college knowledge argue sport. Example wear happen after son thousand discover court.",
+        "bio": "Member suggest another throw month simply. Side rich bed treatment key forward difficult against. Scene in manager easy name feeling billion. Middle yeah which against when bar."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
