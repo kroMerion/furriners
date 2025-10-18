@@ -1,0 +1,25 @@
+{
+    "name": "Eric Houston",
+    "age": 87,
+    "address": {
+        "street": "Rodriguez Forest",
+        "city": "Port Miranda",
+        "state": "Maryland",
+        "zip": "84909"
+    },
+    "contact": {
+        "phone": "576-305-5283",
+        "servicePhone": "800781909"
+    },
+    "birthday": "1938-25-11",
+    "ip": "126.171.144.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign notice same reason field reduce. Behavior feeling floor. Quickly artist from yard man commercial.",
+        "bio": "Computer capital same hope her southern development. Place fly yet with growth.\nStar strategy pretty south research both the popular. Land nearly push foreign."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
