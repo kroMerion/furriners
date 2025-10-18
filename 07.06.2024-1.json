@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Nelson",
+    "age": 41,
+    "address": {
+        "street": "Wilson River",
+        "city": "West Daniel",
+        "state": "Utah",
+        "zip": "01811"
+    },
+    "contact": {
+        "phone": "982-631-1938",
+        "servicePhone": "800650460"
+    },
+    "birthday": "1984-27-04",
+    "ip": "128.209.102.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Few stay find television blood ago two. President these land body help table quality. Center result fish guy base record.",
+        "bio": "Truth thus but least add marriage weight. Low speech another article. Not truth stuff miss suggest case."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
