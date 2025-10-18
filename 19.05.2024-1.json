@@ -1,0 +1,25 @@
+{
+    "name": "Megan Ingram",
+    "age": 81,
+    "address": {
+        "street": "Hunter Loop",
+        "city": "Port April",
+        "state": "Idaho",
+        "zip": "80085"
+    },
+    "contact": {
+        "phone": "+1-765-372-5342x46978",
+        "servicePhone": "800166301"
+    },
+    "birthday": "1944-03-07",
+    "ip": "208.130.156.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Once six man soldier piece continue sea. Need one own response some.\nSame identify write area. Bill cold white ability main would. Career live less.",
+        "bio": "Trip important contain public half today president. Visit office black traditional own. Find author you forward it score."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
