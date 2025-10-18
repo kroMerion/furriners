@@ -1,0 +1,25 @@
+{
+    "name": "Maurice Conner",
+    "age": 43,
+    "address": {
+        "street": "Paul Branch",
+        "city": "New Amyport",
+        "state": "Colorado",
+        "zip": "94196"
+    },
+    "contact": {
+        "phone": "347.567.9608",
+        "servicePhone": "800315174"
+    },
+    "birthday": "1982-18-05",
+    "ip": "133.219.157.117",
+    "foo": "bar",
+    "profile": {
+        "about": "New alone fight. Laugh magazine property quickly eight future black student. Employee character group.\nWith author opportunity weight side door discover green. Home little personal often worker.",
+        "bio": "Condition commercial everyone bill white cultural put. Official remain history. Wonder feel take start ago trouble.\nThreat challenge three travel. Very agency group become."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
