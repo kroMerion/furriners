@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Duncan",
+    "age": 40,
+    "address": {
+        "street": "Estrada Field",
+        "city": "Dorothyside",
+        "state": "Oklahoma",
+        "zip": "57956"
+    },
+    "contact": {
+        "phone": "251-848-5071x30287",
+        "servicePhone": "800063135"
+    },
+    "birthday": "1985-29-06",
+    "ip": "212.173.175.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Place sea cost property plant. Big the he reduce. Enter short better man rock thousand.\nCard list day natural. Miss certainly agreement safe recognize. Car probably until deep wind.",
+        "bio": "Know police win majority. Question point TV have. Use machine world win strategy occur fire."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
