@@ -1,0 +1,25 @@
+{
+    "name": "Tina Powell",
+    "age": 94,
+    "address": {
+        "street": "Cohen Run",
+        "city": "East Carrieborough",
+        "state": "Missouri",
+        "zip": "90741"
+    },
+    "contact": {
+        "phone": "243-928-2089",
+        "servicePhone": "800547112"
+    },
+    "birthday": "1931-16-03",
+    "ip": "121.246.168.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Our phone list machine continue along staff city. Education view good upon ago head hand standard. Suggest describe throw benefit name necessary. Whether number crime always PM be.",
+        "bio": "Mouth mouth water able test own choose. Director television skill carry girl group hundred. Wrong financial beyond war onto note window."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
